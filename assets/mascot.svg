@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" fill="none" role="img" aria-label="Buffy, a small sage-green capsule mascot with a sweatband and an antenna">
+  <defs>
+    <linearGradient id="bodyGrad" x1="60" y1="40" x2="170" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#CFDCC0"/>
+      <stop offset=".55" stop-color="#B8C9A7"/>
+      <stop offset="1" stop-color="#A7BA96"/>
+    </linearGradient>
+    <linearGradient id="bandGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E9E6DA"/>
+    </linearGradient>
+    <linearGradient id="knobGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2D9A6"/>
+      <stop offset="1" stop-color="#DFBB7C"/>
+    </linearGradient>
+    <radialGradient id="shine" cx=".38" cy=".3" r=".5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="112" cy="244" rx="56" ry="9" fill="#9AA98B" opacity=".28"/>
+
+  <!-- antenna -->
+  <path d="M131 76 C140 54 128 40 138 30" stroke="#94A883" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="139" cy="27" r="10" fill="url(#knobGrad)"/>
+  <circle cx="135.5" cy="23.5" r="3.2" fill="#FBEBC9" opacity=".9"/>
+
+  <!-- body -->
+  <path d="M114 66 C152 66 172 94 172 132 C172 180 148 220 114 220 C80 220 56 180 56 132 C56 94 76 66 114 66 Z" fill="url(#bodyGrad)"/>
+  <ellipse cx="92" cy="104" rx="34" ry="26" fill="url(#shine)"/>
+
+  <!-- sweatband -->
+  <path d="M57.5 112 C74 99 152 99 169 111 L170 130 C151 119 76 119 57 130 Z" fill="url(#bandGrad)"/>
+  <path d="M60 122 C78 112 148 112 167 121" stroke="#D9D5C6" stroke-width="2.4" stroke-linecap="round" opacity=".9"/>
+  <path d="M63 111 C80 101 149 101 166 110" stroke="#CFCBBB" stroke-width="1.4" stroke-linecap="round" opacity=".55"/>
+
+  <!-- eyes -->
+  <ellipse cx="95" cy="156" rx="8.2" ry="10.2" fill="#23261F"/>
+  <ellipse cx="137" cy="156" rx="8.2" ry="10.2" fill="#23261F"/>
+  <circle cx="92.4" cy="152.4" r="2.5" fill="#ffffff" opacity=".85"/>
+  <circle cx="134.4" cy="152.4" r="2.5" fill="#ffffff" opacity=".85"/>
+
+  <!-- cheeks -->
+  <ellipse cx="81" cy="176" rx="8" ry="4.6" fill="#E8A28C" opacity=".5"/>
+  <ellipse cx="151" cy="176" rx="8" ry="4.6" fill="#E8A28C" opacity=".5"/>
+
+  <!-- smile -->
+  <path d="M107 178 Q116 188 125 178" stroke="#23261F" stroke-width="4.6" stroke-linecap="round"/>
+
+  <!-- left arm, resting -->
+  <path d="M63 170 C49 178 46 192 51 201" stroke="#A7BA96" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="51" cy="201" r="9.5" fill="#B2C4A1"/>
+
+  <!-- right arm, waving -->
+  <path d="M165 166 C180 160 188 148 185 137" stroke="#AEC1A0" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="185" cy="136" r="9.5" fill="#BACBA9"/>
+
+  <!-- feet -->
+  <rect x="78" y="208" width="26" height="32" rx="13" fill="#AFc29E"/>
+  <rect x="122" y="208" width="26" height="32" rx="13" fill="#AFc29E"/>
+  <path d="M78 232 q13 8 26 0" stroke="#96A985" stroke-width="3" fill="none" opacity=".6"/>
+  <path d="M122 232 q13 8 26 0" stroke="#96A985" stroke-width="3" fill="none" opacity=".6"/>
+</svg>
